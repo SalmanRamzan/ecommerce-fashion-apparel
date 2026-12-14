@@ -1,0 +1,255 @@
+{
+  "folder": "FashionApparel",
+  "slug": "fashion-apparel",
+  "brand": "MORROW",
+  "niche": "Fashion & apparel",
+  "slogan": "Wear what moves you.",
+  "line": "Considered pieces for every version of your day.",
+  "about": "Morrow is a fictional fashion label built around easy silhouettes, lasting details, and a wardrobe that feels like you.",
+  "tone": "editorial",
+  "colors": [
+    "#f5f1e9",
+    "#181c1d",
+    "#ba664b",
+    "#e6d8c9"
+  ],
+  "hero": "/media/hero.jpg",
+  "categories": [
+    {
+      "name": "Outerwear",
+      "slug": "outerwear",
+      "image": "/media/category-0.svg",
+      "description": "Explore our outerwear edit."
+    },
+    {
+      "name": "Dresses",
+      "slug": "dresses",
+      "image": "/media/category-1.svg",
+      "description": "Explore our dresses edit."
+    },
+    {
+      "name": "Knitwear",
+      "slug": "knitwear",
+      "image": "/media/category-2.svg",
+      "description": "Explore our knitwear edit."
+    },
+    {
+      "name": "Shirts",
+      "slug": "shirts",
+      "image": "/media/category-3.svg",
+      "description": "Explore our shirts edit."
+    },
+    {
+      "name": "Denim",
+      "slug": "denim",
+      "image": "/media/category-4.svg",
+      "description": "Explore our denim edit."
+    },
+    {
+      "name": "Accessories",
+      "slug": "accessories",
+      "image": "/media/category-5.svg",
+      "description": "Explore our accessories edit."
+    }
+  ],
+  "products": [
+    {
+      "name": "The City Trench",
+      "slug": "the-city-trench",
+      "category": "outerwear",
+      "price": 188,
+      "oldPrice": 226,
+      "badge": "Best seller",
+      "image": "/media/product-0.svg",
+      "description": "A considered the city trench for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Weekend Jacket",
+      "slug": "weekend-jacket",
+      "category": "outerwear",
+      "price": 146,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-1.svg",
+      "description": "A considered weekend jacket for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Sora Slip Dress",
+      "slug": "sora-slip-dress",
+      "category": "dresses",
+      "price": 128,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-2.svg",
+      "description": "A considered sora slip dress for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Everyday Midi",
+      "slug": "everyday-midi",
+      "category": "dresses",
+      "price": 112,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-3.svg",
+      "description": "A considered everyday midi for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Cloud Knit Crew",
+      "slug": "cloud-knit-crew",
+      "category": "knitwear",
+      "price": 92,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-4.svg",
+      "description": "A considered cloud knit crew for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Ribbed Cardigan",
+      "slug": "ribbed-cardigan",
+      "category": "knitwear",
+      "price": 104,
+      "oldPrice": 125,
+      "badge": "Best seller",
+      "image": "/media/product-5.svg",
+      "description": "A considered ribbed cardigan for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Oxford Poplin Shirt",
+      "slug": "oxford-poplin-shirt",
+      "category": "shirts",
+      "price": 78,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-6.svg",
+      "description": "A considered oxford poplin shirt for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Linen Camp Shirt",
+      "slug": "linen-camp-shirt",
+      "category": "shirts",
+      "price": 68,
+      "oldPrice": null,
+      "badge": "New",
+      "image": "/media/product-7.svg",
+      "description": "A considered linen camp shirt for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Relaxed Straight Jean",
+      "slug": "relaxed-straight-jean",
+      "category": "denim",
+      "price": 118,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-8.svg",
+      "description": "A considered relaxed straight jean for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Wide Leg Denim",
+      "slug": "wide-leg-denim",
+      "category": "denim",
+      "price": 124,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-9.svg",
+      "description": "A considered wide leg denim for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Everyday Tote",
+      "slug": "everyday-tote",
+      "category": "accessories",
+      "price": 56,
+      "oldPrice": 67,
+      "badge": "Best seller",
+      "image": "/media/product-10.svg",
+      "description": "A considered everyday tote for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Silk Neck Scarf",
+      "slug": "silk-neck-scarf",
+      "category": "accessories",
+      "price": 42,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-11.svg",
+      "description": "A considered silk neck scarf for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is this a real online store?",
+      "a": "This is a storefront demo with sample products and prices. Checkout and account screens are for demonstration only."
+    },
+    {
+      "q": "Can I place an order?",
+      "a": "You can explore the cart and checkout flow, but no payment or order is submitted."
+    },
+    {
+      "q": "Are these product images and details final?",
+      "a": "No. Product names, prices, and artwork are placeholder content for this niche storefront."
+    },
+    {
+      "q": "How can I contact the store?",
+      "a": "Use the contact page to preview the form. Messages are not sent from this demo."
+    }
+  ]
+}
